@@ -1,0 +1,41 @@
+════════════════════════════════════════════════════════════════
+QUICK REFERENCE - GITHUB COMMANDS
+════════════════════════════════════════════════════════════════
+
+STEP 1: Create GitHub repo (do this on GitHub website first)
+   Name: bajaj-finserv-hiring-assignment
+   Visibility: PUBLIC
+
+STEP 2: Copy and run these commands exactly:
+────────────────────────────────────────────────────────────────
+cd /Users/yashnandwani/Developer/BajajFinserv
+
+git remote add origin https://github.com/YOUR_USERNAME/bajaj-finserv-hiring-assignment.git
+
+git branch -M main
+
+git push -u origin main
+────────────────────────────────────────────────────────────────
+
+Replace YOUR_USERNAME with your actual GitHub username!
+
+STEP 3: After push, upload JAR on GitHub:
+   1. Go to your repo on GitHub
+   2. Click "Releases" (right side)
+   3. Click "Create a new release"
+   4. Tag version: v1.0.0
+   5. Release title: Final Submission
+   6. Upload file: target/bajaj-finserv-assignment.jar
+   7. Click "Publish release"
+   8. COPY the JAR download URL
+
+STEP 4: Submit form at:
+   https://forms.office.com/r/WFzAwgbNQb
+
+   Enter:
+   - GitHub URL: https://github.com/YOUR_USERNAME/bajaj-finserv-hiring-assignment.git
+   - JAR Link: (the URL you copied from releases)
+
+════════════════════════════════════════════════════════════════
+DONE! Assignment submitted.
+════════════════════════════════════════════════════════════════
